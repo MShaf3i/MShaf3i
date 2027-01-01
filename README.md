@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="waiting-dark.svg">
-  <img src="waiting-light.svg" alt="Refreshing one quote with 120 lines took 28.5 seconds before and takes 3 seconds after." width="100%">
+  <img src="waiting-light.svg" alt="Adding a product to a quote with 120 lines took 28.5 seconds before and takes 3 seconds after." width="100%">
 </picture>
 
-The bars run in real time. The long one is how long a company in Germany waited each time it refreshed a big quote in Odoo. The short one is how long it takes now.
+The bars run in real time. The long one is how long a company in Germany waited each time it added a product with its print options to a big quote in Odoo. The short one is how long it takes now.
 
 I'm Mohanad, an Odoo team lead in Alexandria, Egypt. Companies in Germany and Egypt come to me with one of these three:
 
